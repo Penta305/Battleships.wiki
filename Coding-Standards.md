@@ -20,7 +20,6 @@ Throughout the project, the following coding standard will be used.
 * One statement per line
 * One declaration per line
 * Aim for ordering classes as Fields, Properties, Constructors, Methods
-* Use Parentheses to clarify expressions (brackets like `()`)
 * Adhere to a maximum of 80-characters per line
 * For multi-line braces, each brace will be on its own line.
 ### White-space
@@ -52,3 +51,4 @@ Throughout the project, the following coding standard will be used.
 ### General Rules
 * Use conditional && (and) and || (or) for conditions to make use of short-circuit evaluation
     * as opposed to operators & and |
+* Use Parentheses to clarify expressions (brackets like `()`)
