@@ -1,0 +1,161 @@
+This page holds our team design for a game of Battleships - where we made initial design documentation for our project.
+
+# 1. Team and Title Details
+
+
+
+***
+
+# 2. Overview of gameplay
+
+# Overview
+<p>This fun, pixel design with chiptune music is designed for students who get tired of their lecture and need to get a bit of entertainment without raising attention. Two people will be required for this game.</p> 
+<p>In this game, you will be given a fleet of ships. Your mission is to deploy your fleet and try to sink the entire fleet of your friend before your friend does it to you. You will have some special ability such as special weapons and creating decoys to make the game more exciting!</p>
+<p>The game will be available first on Windows and Mac. Support for iOS and Android will come later</p>
+
+
+
+
+***
+
+# 3. Game Screens & Flow
+
+"Show the basic screens of the game and how a player can get between each. For example, show the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc."
+
+The game screens are as shown below:
+
+# Splash Screen
+![](https://i.imgur.com/72BU9OK.png)
+
+### The splash screen will display momentarily - there are no buttons to direct the flow of the game.
+
+***
+
+# Main Menu Screen
+![](https://i.imgur.com/rWVAo5K.png)
+
+### The main menu screen displays indefinitely until an action is taken.
+
+***
+
+# In-Game Screen
+![](https://i.imgur.com/MNTF3Eu.png)
+
+### The game will play until an end condition is met - including quitting.
+
+***
+
+# Victory Screen
+![](https://i.imgur.com/LTGfG3h.png)
+
+
+### The game will display a victory screen upon a win condition - users can then select how to proceed.
+
+***
+
+# High-Score Screen
+![](https://i.imgur.com/2NvAFYu.png)
+
+### The game will indefinitely display the high-scores until an action is taken.
+
+***
+
+# Credits Screen
+![](https://i.imgur.com/jiJQGlY.png)
+
+### The game will scroll through credits until finished, or if prompted to skip, and return to the menu.
+
+***
+
+# 4. User Interface
+
+<head>
+<h1>User Interface</h1>
+</head>
+
+<body>
+<p> This page Describes in detail the elements of the screens outlined in the Game Screens and Flow page, specifically the user interactions the user does within the screens </p>
+
+<h2>Start-up Screen</h2>
+<p>The Start-Up Screen has no user interaction whatsoever as it only displays momentarily before the game automatically cycles to the main menu Screen. However as far as other functions are concerned the Startup screen needs to be capable of potentially playing sound files and an animated graphic. </p>
+
+<h2> Main Menu Screen </h2>
+<p> The Main Menu Screen serves as the central hub of the game as it is from here that the player begins the game, checks the high scores, can view the help or credits screens or exit the game. This screen needs to be simple to navigate and understand as to not confuse the user and have multiple buttons to perform the following functions:
+<ul>
+<li>Mute/Unmute the game music</li>
+<li>Begin the Standard Battleship game mode</li>
+<li>Begin the Turbo Battleship game mode</li>
+<li>Open the High Scores Screen</li>
+<li>Open the Help screen</li>
+<li>Open the Credits Screen</li>
+<li>Exit the Game, closing the window</li>
+</ul>
+</p>
+
+<h2>In-Game Screen</h2>
+<p> The In-game Screen is the main screen that will be displayed within the game and as such it must be easy for the player to understand what is going on. The Screen must be able to visibly display the players ship placement, the players hits and misses as well as the hits and misses of the Computer controlled opponent. The player must be able to select where they wish to fire by clicking on the grid that displays their hits and misses. This Screen must also display the Players statistics, which are: The number of Shots fired, The number of hits/misses and the number of ships sunk by the player in this game. This page must also have buttons to take the player back to the main menu or to close the game window if they wish to stop playing. </p>
+
+<h2>Victory Screen</h2>
+<p> The victory Screen is displayed when the player wins the game and must display the statistics of both the player and the computer. 
+The Following Statistics need to be displayed for both the player and the computer:
+<ul>
+<li>Number of shots fired</li>
+<li>Number of hits</li>
+<li>Number of misses</li>
+<li>Number of ships sunk</li>
+<li>Number of this players ships remaining</li>
+</ul>
+
+This screen must also have buttons to take the player back to the main menu or to close the game window if they wish to stop playing.</p>
+
+<h2>High Score Screen</h2>
+<p>The high score screen must display the recorded player high scores and the game must save these scores so that they are not lost when the game closes. This Screen must have 2 buttons, one of which will return the player to the main menu, the other resets the high scores, deleting all saved player data.</p>
+
+<h2>Credits Screen</h2>
+<p> this screen scrolls automatically through the game credits and upon completing this will automatically take the player back to the main menu, however there is also a back button on this screen that can take the player back to the main menu should they not want to view the credits. </p>
+
+***
+
+# 5. Gameplay
+
+<header><h1>Gameplay and Rules</h1></header>
+
+<body>
+<section>
+
+Battleships is a game where 2 players each take turns at trying to destroy all of the opponents battleships. Each player will place their 5 Battleships on a 10x10 grid in either horizontal or vertical lines at the start of the game (cannot be diagonal) and will then take turns at choosing grid coordinates to fire on, and the program will tell you whether your shot has hit or missed. This will then trigger the turn to change, and the other player will proceed to do the same thing. Once you hit every square the Battleship has been placed on, the Battleship is then sunk. Sinking all 5 of the opponents Battleships grants you a win.
+</section>
+</body>
+
+***
+
+# 6. Assets
+
+<header><h1>Assets</h1></header
+
+<body>
+<section>
+
+<h3>Sprites for each different kind of ship:</h3>
+<ul>
+<li>Patrol boat</li>
+<li>Submarine</li>
+<li>Destroyer</li>
+<li>Carrier</li>
+<li>Cruiser</li>
+</ul>
+
+<h3>Audio files for:</h3>
+<ul>
+<li>Background music (menu)</li>
+<li>Background music (game)</li>
+<li>Hit sound effect</li>
+<li>Miss sound effect</li>
+<li>Sink sound effect</li>
+<li>Game end chime</li>
+<li>Confirm sound effect</li>
+</ul>
+</section>
+</body>
+
+***
