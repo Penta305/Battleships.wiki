@@ -1,4 +1,4 @@
-_Note: As a general guide, the project will generally base its conventions on the Microsoft C# Coding Conventions:_
+_Note: As a general guide, the project will generally base its conventions on the Microsoft C# Coding Conventions:_ 
 <https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions>
 
 # Coding Conventions C# Battleships
@@ -25,6 +25,7 @@ Throughout the project, the following coding standard will be used.
 * For multi-line braces, each brace will be on its own line.
 ### White-space
 * White-space will use spaces not tabs (4 spaces per level of indentation)
+* Use a space between operators
 * At least one blank-line between Properties, Constructors, Methods
 * Use one block (i.e. 4 spaces) for multi-line parameters or arguments etc.
 ### Comments
