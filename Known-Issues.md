@@ -24,7 +24,7 @@ This page contains information about known issues regarding the Battle-Ship game
  | |  Draw the play button |  |  |
  | Discovery Controller |  |  |  |
  | EndingGameController |  |The win/lose state doesn't show up|  |
- | GameController | Add and remove handler |  |  |
+ | GameController | Add and remove handler | Clicking on an already shot tile increments shot counter  |  |
  | GameLogic |  |  |  |
  | GameResource | DrawBitmapPart |  |  |
  |  | DrawTextLine  |  |  |
