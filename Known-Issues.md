@@ -19,4 +19,17 @@ This page contains information about known issues regarding the Battle-Ship game
 # Known Code Issues from Documentation
  | Filename | TODO | BUG | FIXME |
  | --- | --- | --- | --- |
- | a | b | c | d |
+ | Deployment controller| Draw text for the up/down and left/right button | Deployment of ship | Deployment of ship |
+ | |  Draw the ship and draw the text | | |
+ | |  Draw the play button |  |  |
+ | Discovery Controller |  |  |  |
+ | EndingGameController |  |  |  |
+ | GameController | Add and remove handler |  |  |
+ | GameLogic |  |  |  |
+ | GameResource | DrawBitmapPart |  |  |
+ |  | DrawTextLine  | c | d |
+ | GameState | b | c | d |
+ | GameState | b | c | d |
+ | GameState | b | c | d |
+ | GameState | b | c | d |
+ | GameState | b | c | d |
