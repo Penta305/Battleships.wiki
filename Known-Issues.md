@@ -23,7 +23,7 @@ This page contains information about known issues regarding the Battle-Ship game
  | |  Draw the ship and draw the text | | |
  | |  Draw the play button |  |  |
  | Discovery Controller |  |  |  |
- | EndingGameController |  |  |  |
+ | EndingGameController |  |The win/lose state doesn't show up|  |
  | GameController | Add and remove handler |  |  |
  | GameLogic |  |  |  |
  | GameResource | DrawBitmapPart |  |  |
