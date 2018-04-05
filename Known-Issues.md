@@ -6,6 +6,6 @@
 This page contains information about known issues regarding the Battle-Ship game project.
 
 # List of Known Issues
-* a
-* b
-* c
+* Placement of ships is not set to the same position as the mouse
+* Can only start a game when the top ship is selected
+* 
