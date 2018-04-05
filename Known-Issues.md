@@ -27,9 +27,28 @@ This page contains information about known issues regarding the Battle-Ship game
  | GameController | Add and remove handler |  |  |
  | GameLogic |  |  |  |
  | GameResource | DrawBitmapPart |  |  |
- |  | DrawTextLine  | c | d |
- | GameState | b | c | d |
- | GameState | b | c | d |
- | GameState | b | c | d |
- | GameState | b | c | d |
- | GameState | b | c | d |
+ |  | DrawTextLine  |  |  |
+ | HighScoreController | Clear the screen to Black and draw white text “Main Menu” |  |  |
+ |  | Clear the screen to Black and draw white text “Pause”
+ |  |  |
+ |  | Clear the screen to Black and draw white text “setting”
+ |  |  |
+ |  | Draw the white background for all menu
+ |  |  |
+ | AIHardPlayer |  |  |  |
+ | AIMediumPlayer |  |  |  |
+ | AIOption |  |  |  |
+ | AIPlayer |  |  |  |
+ | AttackResult |  |  |  |
+ | BattleShipsGame |  |  |  |
+ | Directions |  |  |  |
+ | ISeaGrid |  |  |  |
+ | Player |  |  |  |
+ | ResultOfAttack |  |  |  |
+ | SeaGrid |  |  |  |
+ | SeaGridAdapter |  |  |  |
+ | Ship|  |  |  |
+ | ShipName|  |  |  |
+ | Tile|  |  |  |
+ | TileView|  |  |  |
+
