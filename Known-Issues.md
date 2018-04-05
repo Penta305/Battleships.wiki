@@ -9,6 +9,7 @@ This page contains information about known issues regarding the Battle-Ship game
 * Placement of ships is not set to the same position as the mouse
 * Can only start a game when the top ship is selected
 * High scores aren't saved
+* Sound file siren.wav is missing or not working
 
 ## Game
 * Clicking on an already shot tile increments shot counter but do not actually shoot
