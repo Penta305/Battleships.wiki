@@ -29,26 +29,8 @@ This page contains information about known issues regarding the Battle-Ship game
  | GameResource | DrawBitmapPart |  |  |
  |  | DrawTextLine  |  |  |
  | HighScoreController | Clear the screen to Black and draw white text “Main Menu” | High scores aren't saved |  |
- |  | Clear the screen to Black and draw white text “Pause”
- |High score only allows 2 letters  |  |
- |  | Clear the screen to Black and draw white text “setting”
- |  |  |
- |  | Draw the white background for all menu
- |  |  |
- | AIHardPlayer |  |  |  |
- | AIMediumPlayer |  |  |  |
- | AIOption |  |  |  |
- | AIPlayer |  |  |  |
- | AttackResult |  |  |  |
- | BattleShipsGame |  |  |  |
- | Directions |  |  |  |
- | ISeaGrid |  |  |  |
- | Player |  |  |  |
- | ResultOfAttack |  |  |  |
- | SeaGrid |  |  |  |
- | SeaGridAdapter |  |  |  |
- | Ship|  |  |  |
- | ShipName|  |  |  |
- | Tile|  |  |  |
- | TileView|  |  |  |
+ |  | Clear the screen to Black and draw white text “Pause” | High score only allows 2 letters  |  |
+ |  | Clear the screen to Black and draw white text “setting” |  |  |
+ |  | Draw the white background for all menu |  |  |
+ | UtilityController |  | Ship movement buttons are unclickable |  |
 
