@@ -7,7 +7,7 @@ This page contains information about known issues regarding the Battle-Ship game
 
 # List of Known Issues
 * Placement of ships is not set to the same position as the mouse
-* Can only start a game when the top ship is selected
+* Can only start a game when the top ship is selected, otherwise the selected ship is removed
 * High scores aren't saved
 * Sound file siren.wav is missing or not working
 * Ship movement buttons are unclickable
