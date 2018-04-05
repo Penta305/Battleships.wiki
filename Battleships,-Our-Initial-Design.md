@@ -25,10 +25,35 @@ This wiki is going to outline what we plan to do with our Battleship game
 
 # 2. Overview of gameplay
 
-# Overview
-<p>This fun, pixel design with chiptune music is designed for students who get tired of their lecture and need to get a bit of entertainment without raising attention. Two people will be required for this game.</p> 
-<p>In this game, you will be given a fleet of ships. Your mission is to deploy your fleet and try to sink the entire fleet of your friend before your friend does it to you. You will have some special ability such as special weapons and creating decoys to make the game more exciting!</p>
-<p>The game will be available first on Windows and Mac. Support for iOS and Android will come later</p>
+<h2>Overview </h2>
+This game is designed for students who get tired of their lecture and need to get a bit of entertainment without raising attention. You can play with computer or with one of your friends.
+<h2>Design</h2>
+The game features a retro design (pixel design) and chiptune music so that the game could be fun but also easy for the team to design and fix bugs.
+<h2>Gameplay</h2>
+If you choose to play with computer, you can decide level of computer player: easy, medium and hard. In this game, you and your opponent will be given two grids and a fleet of different ships with different sizes. One grid will be used for your ship deployment and one grid will be the representation of your opponent’s grid.
+
+
+The fleet of ships includes:
+* Tug: 1
+* Submarine: 2
+* Destroyer: 3
+* Battleship: 4
+* Aircraft Carrier: 5
+
+Your mission is to deploy your fleet and try to sink each ship of your opponent. 
+
+You deploy your fleet by putting all of your ship on the given grid. You may not beginning the game when either you or your opponent has not finished deploying all given ships. Ships can be placed vertically or horizontally. Depending on their sizes, different ships occupies different number of tiles. Ships cannot overlap each other. If you get stuck in deploying ships, a “random deployment” help you deploying the ship randomly
+
+Once everyone finish deploying ship, the game may begin. In the beginning of the game, you will be given the first turn to shoot. If you shoot on the tile that has no ship ( a “missed”), the title you shoot will turn blue and the turn will be given to other people. If you shoot on the tile that is occupied by a ship (a “shoot”), that title you shoot will turn red and you can continue shooting until you make “a missed”. As different ships have different sizes, some ships may take multiple hits to be destroyed. 
+
+Once you manage to destroy the whole fleet of your opponent, you win. Otherwise, you lose.
+
+After finishing your game, you can see your score and compare your score to your previous attempts
+  
+In further updates, you will have some special ability such as special weapons that can do multiple hits at once, a radar to scan a part of the grid and creating decoys to make the game more exciting!
+<h2>Support platform</h2>
+The game will be available first on Windows and Mac. Support for iOS and Android will come later
+
 
 
 
