@@ -28,9 +28,9 @@ This page contains information about known issues regarding the Battle-Ship game
  | GameLogic |  |  |  |
  | GameResource | DrawBitmapPart |  |  |
  |  | DrawTextLine  |  |  |
- | HighScoreController | Clear the screen to Black and draw white text “Main Menu” |  |  |
+ | HighScoreController | Clear the screen to Black and draw white text “Main Menu” | High scores aren't saved |  |
  |  | Clear the screen to Black and draw white text “Pause”
- |  |  |
+ |High score only allows 2 letters  |  |
  |  | Clear the screen to Black and draw white text “setting”
  |  |  |
  |  | Draw the white background for all menu
