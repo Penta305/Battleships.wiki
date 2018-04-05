@@ -32,5 +32,6 @@ This page contains information about known issues regarding the Battle-Ship game
  |  | Clear the screen to Black and draw white text “Pause” | High score only allows 2 letters  |  |
  |  | Clear the screen to Black and draw white text “setting” |  |  |
  |  | Draw the white background for all menu |  |  |
+ | MenuController | Clear the Game menu screen to black |  | Draw the menu button |
  | UtilityController |  | Ship movement buttons are unclickable |  |
 
