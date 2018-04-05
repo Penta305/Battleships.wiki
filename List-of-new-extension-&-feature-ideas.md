@@ -3,4 +3,4 @@ Every team member is responsible for doing this and adding to the list on wiki."
 
 * Back to menu button from game-setup screen
 * Exit button from game
-* c
+* No "You lose" text or indicator on game-loss
