@@ -15,3 +15,8 @@ This page contains information about known issues regarding the Battle-Ship game
 
 ## Game
 * Clicking on an already shot tile increments shot counter but do not actually shoot
+
+# Known Code Issues from Documentation
+ | Filename | TODO | BUG | FIXME |
+ | --- | --- | --- | --- |
+ | a | b | c | d |
