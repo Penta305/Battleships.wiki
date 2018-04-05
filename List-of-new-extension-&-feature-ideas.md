@@ -2,5 +2,5 @@
 Every team member is responsible for doing this and adding to the list on wiki."
 
 * Back to menu button from game-setup screen
-* b
+* Exit button from game
 * c
