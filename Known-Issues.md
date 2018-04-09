@@ -37,4 +37,12 @@ This page contains information about known issues regarding the Battle-Ship game
 ## Evaluation of the usefulness of comments in code
 Generally speaking, comments for the code proved to be useful as  they explain a lot behaviours of functions. However, there are some sections that need to be more clarified 
  
-
+ | File Name | Issue with comments |
+ | --- | --- |
+ |  a1 |  a2 |
+ |  a1 |  a2 |
+ |  a1 |  a2 |
+ |  a1 |  a2 |
+ |  a1 |  a2 |
+ |  a1 |  a2 |
+ |  a1 |  a2 |
