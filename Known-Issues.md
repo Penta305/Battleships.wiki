@@ -34,4 +34,7 @@ This page contains information about known issues regarding the Battle-Ship game
  |  | Draw the white background for all menu |  |  |
  | MenuController | Clear the Game menu screen to black |  | Draw the menu button |
  | UtilityController |  | Ship movement buttons are unclickable |  |
+## Evaluation of the usefulness of comments in code
+Generally speaking, comments for the code proved to be useful as  they explain a lot behaviours of functions. However, there are some sections that need to be more clarified 
+ 
 
