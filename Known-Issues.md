@@ -39,10 +39,16 @@ Generally speaking, comments for the code proved to be useful as  they explain a
  
  | File Name | Issue with comments |
  | --- | --- |
+ | Deployment controller |  a2 |
+ | Discovery Controller |  a2 |
+ | EndingGameController |  a2 |
+ | GameController |  a2 |
+ | GameLogic |  a2 |
+ | GameResource |  a2 |
+ | HighScoreController	 |  a2 |
+ | MenuController |  a2 |
+ | UtilityController |  a2 |
  |  a1 |  a2 |
  |  a1 |  a2 |
  |  a1 |  a2 |
- |  a1 |  a2 |
- |  a1 |  a2 |
- |  a1 |  a2 |
- |  a1 |  a2 |
+
