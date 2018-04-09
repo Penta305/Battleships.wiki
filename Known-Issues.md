@@ -39,10 +39,11 @@ Generally speaking, comments for the code proved to be useful as  they explain a
  
  | File Name | Issue with comments |
  | --- | --- |
- | Deployment controller |  a2 |
- | Discovery Controller |  a2 |
- | EndingGameController |  a2 |
- | GameController |  a2 |
+ | Deployment controller | There should be comments about buttons being created in the Module "DeploymentController"   |
+ | Discovery Controller |  No issue |
+ | EndingGameController |  Comment on Public Sub "EndingGameController" about what is draw and what text is printed |
+ | GameController | More detail on how the sub "PlayHitSequence" and "PlayMisseSequence" work |
+ |  | Specify more what happen to the game when different value of "ResultOfAtact" is set in Sub "Attack complete"|
  | GameLogic |  a2 |
  | GameResource |  a2 |
  | HighScoreController	 |  a2 |
