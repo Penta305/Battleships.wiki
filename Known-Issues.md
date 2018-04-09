@@ -44,12 +44,13 @@ Generally speaking, comments for the code proved to be useful as  they explain a
  | EndingGameController |  Comment on Public Sub "EndingGameController" about what is draw and what text is printed |
  | GameController | More detail on how the sub "PlayHitSequence" and "PlayMisseSequence" work |
  |  | Specify more what happen to the game when different value of "ResultOfAtact" is set in Sub "Attack complete"|
- | GameLogic |  a2 |
- | GameResource |  a2 |
- | HighScoreController	 |  a2 |
- | MenuController |  a2 |
- | UtilityController |  a2 |
- |  a1 |  a2 |
- |  a1 |  a2 |
- |  a1 |  a2 |
-
+ | GameLogic | Explanation on the sequence of game|
+ | GameResource | More detail on what kind of resource is loaded in the Public Module "GameResource" |
+ |  | More detail on what type of content that each dictionary is going to stored |
+ |  | How the loading screen, the introduction of the game and the ending of the loading screen are loaded needs more explanation |
+ | GameState | No Issue|
+ | HighScoreController	 | No Issue |
+ | MenuController | The creation of menu and buttons need more explanation |
+ | UtilityController | There should be marks on which items are created |
+ | All files in "Model" folder | No Issue |
+ 
