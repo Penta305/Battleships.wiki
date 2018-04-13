@@ -13,11 +13,19 @@
  | AIHardPlayer | The AI player for hard mode |
  | AIMediumPlayer | The AI player for medium mode |
  | AIOption | Contains AI player level |
- | --------- | -------- |
- | --------- | -------- |
- | --------- | -------- |
- | --------- | -------- |
- | --------- | -------- |
+ | AIPlayer | The AI player for easy mode |
+ | AttackResult | Specify the result after an attack is made |
+ | BattleShipsGame | Add two players to the game, ensure the deployment of ships of both players, allow shooting ships and swapping turn and check whether players are destroyed |
+ | Direction | Contain the direction for ship deployment |
+ | ISeaGrid | Defines the grid that allows player to  attack opponent |
+ | Player | Allow players to have their own _playerGrid and see _EnemyGrid. Check for ship deployment and destruction. Allow player to attack  |
+ | ResultOfAttack | Define the result of each shot  |
+ | SeaGrid | Responsible for creating grid for ship deployment  |
+ | SeaGridAdapter | Allow changes to sea grid view |
+ | Ship | Responsible for drawing ships |
+ | ShipName | Name of ships and corresponding numbers  |
+ | Tile | Controlling tile, allows tile to know if there is a ship on it and whether it has been shooted or not |
+ | TileView | Controlling how the tile looks |
 
 
 
@@ -25,29 +33,4 @@
 
 
 
-AIPlayer
-The AI player for easy mode
-AttackResult
-Specify the result after an attack is made
-BattleShipsGame
-Add two players to the game, ensure the deployment of ships of both players, allow shooting ships and swapping turn and check whether players are destroyed
-Direction
-Contain the direction for ship deployment
-ISeaGrid
-Defines the grid that allows player to  attack opponent
-Player
-Allow players to have their own _playerGrid and see _EnemyGrid. Check for ship deployment and destruction. Allow player to attack 
-ResultOfAttack
-Define the result of each shot 
-SeaGrid
-Responsible for creating grid for ship deployment 
-SeaGridAdapter
-Allow changes to sea grid view
-Ship
-Responsible for drawing ships
-ShipName
-Name of ships and corresponding numbers 
-Tile
-Controlling tile, allows tile to know if there is a ship on it and whether it has been shooted or not
-TileView
-Controlling how the tile looks
+
