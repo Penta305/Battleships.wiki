@@ -12,6 +12,9 @@ This page contains information about known issues regarding the Battle-Ship game
 * High score only allows 2 letters
 * Sound file siren.wav is missing or not working
 * Ship movement buttons are unclickable
+* Exiting Game Doesn't quit but remains a white-screen
+* SwinGame Animation doesn't show loading bar at beginning
+
 
 ## Game
 * Clicking on an already shot tile increments shot counter but do not actually shoot
