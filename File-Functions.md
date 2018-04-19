@@ -2,7 +2,7 @@
 
 <p> This page contains a description of the function of each file found in the src folder of the project.</p>
 
-
+<h2> File Function list:</h2>
 <p>
 Deployment controller: Responsible for deployment of ship
 
